@@ -1,0 +1,2 @@
+# BeSmartupd
+studyinc
